@@ -1,0 +1,820 @@
+{
+  "generatedAt": "2026-12-22T03:35:02.352Z",
+  "embeddingModel": "gemini-embedding-2",
+  "generationModel": "gemini-helium",
+  "chunkCount": 143,
+  "summary": {
+    "compulsoryTotal": 10,
+    "compulsoryAnswered": 10,
+    "compulsoryPageCitationHits": 10,
+    "unseenTotal": 3,
+    "unseenAnswered": 3,
+    "outOfScopeTotal": 3,
+    "outOfScopeProperlyRefused": 3,
+    "avgLatencyMs": 22186
+  },
+  "results": [
+    {
+      "id": "Q1",
+      "category": "compulsory",
+      "question": "What is the minimum attendance needed for course promotion and to write the semester-end exam?",
+      "expectedPages": [
+        12,
+        28
+      ],
+      "answer": "You need a minimum of **85% attendance** for course promotion and to be eligible to appear for the semester-end examination [S1][S4].\n\n### Additional Attendance Rules\n- **Condonation:** Up to **10% condonation** may be granted by the Principal, College of Engineering, for medical emergencies if proper documentation is submitted within a week, along with a condonation fee [S1].\n- **Marginal Cases:** Attendance slightly below **75%** due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor [S1].\n- **Consequence of Shortfall:** Failing to meet the minimum attendance requirement results in a **\"DT\" (detained)** grade in that course, meaning you must re-register and complete all classwork, assessments, and evaluations again [S2].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        12,
+        13,
+        28
+      ],
+      "citedSections": [
+        "Attendance requirements leading to promotion",
+        "Course-based promotion and detention policy",
+        "FAQs"
+      ],
+      "topScoreDense": 0.8307,
+      "topScoreBm25": 20.5922,
+      "totalMs": 11207,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p12_c04",
+          "section": "Attendance requirements leading to promotion",
+          "pageNumber": 12,
+          "pdfPage": 11,
+          "chunkType": "text",
+          "excerpt": "Attendance requirements leading to promotion\n\n• Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam.\n\n• Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam.\n\n• Marginal Cases: Attendance slightly below 75% due to severe medical or valid...",
+          "relevanceNote": "States the 85% minimum attendance requirement, 10% medical condonation, and marginal cases below 75%.",
+          "denseScore": 0.8307,
+          "bm25Score": 20.5922,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S2",
+          "chunkId": "p13_c03",
+          "section": "Course-based promotion and detention policy",
+          "pageNumber": 13,
+          "pdfPage": 12,
+          "chunkType": "text",
+          "excerpt": "Course-based promotion and detention policy\n\n• Minimum Attendance: Students must meet the minimum attendance requirement to be promoted in a course. If a student fails to meet this requirement, their grade in the course will be marked as \"DT\", indicating that the student is detained in the course.\n\n• Next Steps after detention: Student must re-register in a detained course and study it completely by attending the classwork, submitting all assessments, taking all evaluation co...",
+          "relevanceNote": "Explains the DT (detained) grade and re-registration requirement if minimum attendance is not met.",
+          "denseScore": 0.7789,
+          "bm25Score": 13.6325,
+          "rrfScore": 0.04897
+        },
+        {
+          "sourceId": "S4",
+          "chunkId": "p28_c02",
+          "section": "FAQs",
+          "pageNumber": 28,
+          "pdfPage": 27,
+          "chunkType": "faq",
+          "excerpt": "Q: Can I get an attendance waiver?\n\nA: Students with a CGPA and SGPA of 9.00 or higher in the previous semester can get an attendance waiver for up to three courses with prior approval.\n\nQ: What is the minimum attendance requirement for promotion?\n\nA: 85% attendance is required for course promotion and appearing for the semester-end exam.\n\nQ: Can I transfer to a different branch?\n\nA: Under special circumstances, you may be permitted to transfer branches after the second semes...",
+          "relevanceNote": "FAQ confirming 85% attendance is required for course promotion and appearing for the semester-end exam.",
+          "denseScore": 0.7272,
+          "bm25Score": 15.8361,
+          "rrfScore": 0.04562
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "category": "compulsory",
+      "question": "I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?",
+      "expectedPages": [
+        12,
+        28
+      ],
+      "answer": "Yes, you may be allowed to appear for the semester-end exam if you are granted attendance condonation [S1]. **1. Eligibility to write the exam:** The minimum required attendance for course promotion and appearing for the semester-end exam is 85% [S1] [S6]. Because 78% is 7% below the minimum, it falls within the **up to 10% condonation** range allowed for medical emergencies [S1]. **2. What you must do:** To seek condonation from the Principal, College of Engineering, you must submit **proper medical documentation within a week** and pay the **condonation fee** to appear for the semester-end exam [S1]. **3. Attendance marks:** No, you will receive **zero attendance marks**. Attendance below 85% results in zero marks, **even with condonation** [S3].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        12,
+        28
+      ],
+      "citedSections": [
+        "Attendance requirements leading to promotion",
+        "Attendance-based marks",
+        "FAQs"
+      ],
+      "topScoreDense": 0.824,
+      "topScoreBm25": 22.2002,
+      "totalMs": 18011,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p12_c04",
+          "section": "Attendance requirements leading to promotion",
+          "pageNumber": 12,
+          "pdfPage": 11,
+          "chunkType": "text",
+          "excerpt": "Attendance requirements leading to promotion\n\n• Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam.\n\n• Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester- end exam.\n\n• Marginal Cases: Attendance slightly below 75% due to severe medical or valid...",
+          "relevanceNote": "States 85% minimum attendance, up to 10% condonation for medical emergencies by the Principal, 1-week documentation deadline, and condonation fee.",
+          "denseScore": 0.824,
+          "bm25Score": 22.2002,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S3",
+          "chunkId": "p12_c05",
+          "section": "Attendance-based marks",
+          "pageNumber": 12,
+          "pdfPage": 11,
+          "chunkType": "text",
+          "excerpt": "Attendance-based marks\n\n• Optional Marks: Course coordinators can allocate up to 5% of the total marks for attendance, clearly stated in the course handout and approved by the Dean of Academics through proper channel.\n\n• Mark Distribution: Marks are awarded based on attendance ranges: 85-88% = 1 mark, 89-91% = 2 marks, and so on.\nBelow 85% results in zero marks, even with condonation.\n\n• Applicability: Attendance marks, if given, apply to all L-T-P-S components cumulatively,...",
+          "relevanceNote": "States that attendance below 85% results in zero attendance marks, even with condonation.",
+          "denseScore": 0.7771,
+          "bm25Score": 13.8803,
+          "rrfScore": 0.04765
+        },
+        {
+          "sourceId": "S6",
+          "chunkId": "p28_c02",
+          "section": "FAQs",
+          "pageNumber": 28,
+          "pdfPage": 27,
+          "chunkType": "faq",
+          "excerpt": "Q: Can I get an attendance waiver?\n\nA: Students with a CGPA and SGPA of 9.00 or higher in the previous semester can get an attendance waiver for up to three courses with prior approval.\n\nQ: What is the minimum attendance requirement for promotion?\n\nA: 85% attendance is required for course promotion and appearing for the semester-end exam.\n\nQ: Can I transfer to a different branch?\n\nA: Under special circumstances, you may be permitted to transfer branches after the second semes...",
+          "relevanceNote": "FAQ confirming 85% minimum attendance requirement for promotion and appearing for the semester-end exam.",
+          "denseScore": 0.7418,
+          "bm25Score": 12.8965,
+          "rrfScore": 0.04414
+        }
+      ]
+    },
+    {
+      "id": "Q3",
+      "category": "compulsory",
+      "question": "In the College of Engineering, how are marks split between Semester-In and Semester-End evaluation, and what is needed to pass?",
+      "expectedPages": [
+        13,
+        14
+      ],
+      "answer": "In the **College of Engineering**, marks are split as follows:\n\n| Component | Weightage (%) | Minimum Pass Requirement |\n| --- | --- | --- |\n| **Semester-In Evaluation (A)** | **60%** [S1] [S5] | — |\n| **Semester-End Examination (B)** | **40%** [S1] | **40%** [S1] |\n| **Total (A + B)** | **100%** [S1] | **40%** [S1] |\n\n### What is needed to pass\n- You must achieve at least **40%** in the **Semester-End Examination (B)** [S1].\n- You must achieve at least **40%** in **total (A + B)** combined [S1].\n- Additionally, to pass a course, you must meet or exceed the minimum passing marks specified for each end-semester summative assessment component mentioned in the course handout [S3].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        13,
+        14
+      ],
+      "citedSections": [
+        "Assessment & Evaluation",
+        "Semester-In Evaluation",
+        "Semester-End Evaluation"
+      ],
+      "topScoreDense": 0.8727,
+      "topScoreBm25": 26.6241,
+      "totalMs": 27987,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p13_c06",
+          "section": "Assessment & Evaluation",
+          "pageNumber": 13,
+          "pdfPage": 12,
+          "chunkType": "table",
+          "excerpt": "| College / School Name | Semester-In Evaluation Weightage % (A) | Sem End Examination Weightage % (B) | Minimum Pass % Total (A+B) | Minimum Pass % Sem End (B) |\n| --- | --- | --- | --- | --- |\n| College of Engineering | 60 | 40 | 40 | 40 |",
+          "relevanceNote": "Table showing College of Engineering weightage split (60% Semester-In, 40% Sem End) and minimum pass requirements (40% Sem End, 40% Total).",
+          "denseScore": 0.8727,
+          "bm25Score": 26.6241,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S5",
+          "chunkId": "p14_c01",
+          "section": "Semester-In Evaluation",
+          "pageNumber": 14,
+          "pdfPage": 13,
+          "chunkType": "text",
+          "excerpt": "Semester-In Evaluation\n\nThe following guidelines are followed for the Semester In evaluation.\n\n• The process of evaluation is continuous throughout the semester\n\n• The distribution of marks for Semester In evaluation is 60 percent of aggregate marks of the course.\n\n• The distribution of weightage for various evaluation components are decided and notified by the course coordinator through the course handout after approval by the Dean Academics, prior to the beginning of the se...",
+          "relevanceNote": "Confirms that Semester-In evaluation accounts for 60 percent of aggregate course marks.",
+          "denseScore": 0.7518,
+          "bm25Score": 11.6632,
+          "rrfScore": 0.04679
+        },
+        {
+          "sourceId": "S3",
+          "chunkId": "p14_c04",
+          "section": "Semester-End Evaluation",
+          "pageNumber": 14,
+          "pdfPage": 13,
+          "chunkType": "text",
+          "excerpt": "Semester-End Evaluation\n\nThe following guidelines are followed for the End Semester evaluation.\n\n• The end-semester evaluation typically includes a variety of components such as Sem End Exams, projects, presentations, or practical assessments, skill assessments as detailed in the course handout.\n\n• Each component is evaluated based on the criteria outlined in the course handout.\n\n• The distribution of weightage for various evaluation components are decided and notified by the...",
+          "relevanceNote": "States that students must meet or exceed minimum passing marks for each end-semester summative assessment component in the course handout.",
+          "denseScore": 0.7621,
+          "bm25Score": 16.8961,
+          "rrfScore": 0.04936
+        }
+      ]
+    },
+    {
+      "id": "Q4",
+      "category": "compulsory",
+      "question": "Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?",
+      "expectedPages": [
+        16
+      ],
+      "answer": "Under **absolute grading**, a score of **72%** falls in the **70 – 79%** range, which corresponds to the letter grade **A** (Very Good) and a grade point of **8** [S1]. **Relative grading** can only be used for a section of a course in which the number of registered students is **greater than or equal to 25** [S2]. The choice between absolute and relative grading is decided by the **Course Coordinator** with due approval from the **Dean Academics** and is specified in the course handout [S2].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        16
+      ],
+      "citedSections": [
+        "Grading Process"
+      ],
+      "topScoreDense": 0.8391,
+      "topScoreBm25": 31.6193,
+      "totalMs": 4009,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p16_c04",
+          "section": "Grading Process",
+          "subsection": "(ii) Relative Grading",
+          "pageNumber": 16,
+          "pdfPage": 15,
+          "chunkType": "table",
+          "excerpt": "(i) Absolute Grading: The list of absolute grades and its connotation are given below: | Performance | Letter Grade | Grade Point | Percentage of marks | | --- | --- | --- | --- | | Outstanding | O | 10 | 90 - 100 | | Excellent | A+ | 9 | 80 - 89 | | Very Good | A | 8 | 70 - 79 | | Good | B+ | 7 | 60 - 69 | | Above Average | B | 6 | 50 - 59 | | Average | C | 5 | 46 - 49 | | Pass | P | 4 | 40 - 45 | | Fail | F | 0 | 0 - 39 | | Absent | AB | 0 | Absent |  (ii) Relative Grading:...",
+          "relevanceNote": "Absolute grading table showing 70 - 79% corresponds to Letter Grade A (Very Good) and Grade Point 8.",
+          "denseScore": 0.8391,
+          "bm25Score": 31.6193,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S2",
+          "chunkId": "p16_c01",
+          "section": "Grading Process",
+          "pageNumber": 16,
+          "pdfPage": 15,
+          "chunkType": "text",
+          "excerpt": "Grading Process\n\nAt the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout.",
+          "relevanceNote": "Rule stating relative grading applies only when registered students >= 25, decided by Course Coordinator with Dean Academics approval.",
+          "denseScore": 0.8085,
+          "bm25Score": 22.076,
+          "rrfScore": 0.05
+        }
+      ]
+    },
+    {
+      "id": "Q5",
+      "category": "compulsory",
+      "question": "What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?",
+      "expectedPages": [
+        11,
+        18
+      ],
+      "answer": "### Conditions for First Class with Distinction\nTo be awarded a degree with **First Class with Distinction**, a student must meet the following conditions:\n- Achieve a **CGPA greater than or equal to 7.75** [S2].\n- Have **cleared all courses in the first attempt** [S2].\n- Have **fulfilled all program requirements** within the program-specified minimum years duration [S2].\n\n### Effect of Taking a Supplementary Exam\n**Yes**, taking a supplementary exam directly affects eligibility:\n- A student is **not eligible** for the award of a degree with First Class with Distinction if they opt for the supplementary option [S1].\n- Additionally, because Gold and Silver medals require First Class with Distinction (and grades obtained through betterment/supplementary exams are not considered), taking a supplementary exam also disqualifies a student from receiving those medals [S3].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        11,
+        18
+      ],
+      "citedSections": [
+        "Award of Class",
+        "Supplementary",
+        "Award of Medals"
+      ],
+      "topScoreDense": 0.8243,
+      "topScoreBm25": 21.4441,
+      "totalMs": 9845,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S2",
+          "chunkId": "p11_c03",
+          "section": "Award of Class",
+          "pageNumber": 11,
+          "pdfPage": 10,
+          "chunkType": "text",
+          "excerpt": "Award of Class\n\nA student having cleared all the courses and met all the requirements for the award of degree with:\n\n• Pass class: CGPA greater than or equal to 5.25 and lesser than 5.75.\n\n• Second class: CGPA greater than or equal to 5.75 and lesser than 6.75.\n\n• First class: CGPA greater than or equal to 6.75 and lesser than 7.75\n\n• First class with Distinction: CGPA greater than or equal to 7.75, provided the student has cleared all the courses in first attempt and must ha...",
+          "relevanceNote": "States the CGPA threshold (≥ 7.75), first-attempt requirement, and minimum duration condition for First Class with Distinction.",
+          "denseScore": 0.7738,
+          "bm25Score": 13.5765,
+          "rrfScore": 0.04947
+        },
+        {
+          "sourceId": "S1",
+          "chunkId": "p18_c02",
+          "section": "Supplementary",
+          "pageNumber": 18,
+          "pdfPage": 17,
+          "chunkType": "text",
+          "excerpt": "• Student may be required to pay a supplementary exam fee. Details on the fee structure and payment process will be provided along with the supplementary exam notification.\n\n• A student is not eligible for the award of a degree with first class with Distinction, if they opt for the\nSupplementary option.",
+          "relevanceNote": "Explicitly states that opting for the supplementary option makes a student ineligible for First Class with Distinction.",
+          "denseScore": 0.8243,
+          "bm25Score": 21.4441,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S3",
+          "chunkId": "p11_c04",
+          "section": "Award of Medals",
+          "pageNumber": 11,
+          "pdfPage": 10,
+          "chunkType": "text",
+          "excerpt": "Award of Medals\n\nKLEF awards Gold and Silver medals to the top two candidates in each program after successful completion of their study.\nThe medals are awarded based on their CGPA during the Annual Convocation with the following constraints:\n\n• The grade obtained through betterment/ supplementary will not be considered for this award.\n\n• He/She must have obtained first class with distinction for the award of Gold or Silver-medal.",
+          "relevanceNote": "Notes that supplementary grades are not considered for medals and that First Class with Distinction is required for Gold or Silver medals.",
+          "denseScore": 0.7079,
+          "bm25Score": 13.7559,
+          "rrfScore": 0.04817
+        }
+      ]
+    },
+    {
+      "id": "Q6",
+      "category": "compulsory",
+      "question": "Who is eligible for a betterment exam, and how does it affect an Honors degree?",
+      "expectedPages": [
+        17
+      ],
+      "answer": "### Eligibility for a Betterment Exam\nA student can improve their grade in a course through betterment in two ways [S8]:\n\n* **Reappearing for the semester-end examination (theory part only):** A student is eligible if they meet **all** of the following conditions [S1]:\n  * They have **passed** the course [S1].\n  * Their **CGPA is less than or equal to 6.75** [S1].\n  * Their grade in the respective course is **equal to or lower than a 'C'** [S1].\n  * *(Note: When reappearing, the best of the two grades is considered [S1].)*\n* **Re-registering for a course:** A student may re-register for any course in any semester during the program to improve their grade if their current grade is **lower than 'B+'**, subject to the approval of the **Dean Academics** and in accordance with academic regulations [S1].\n\n**Ineligible Courses:** A student **cannot** reappear for the semester-end examination in courses with an L-T-P-S structure such as `0-0-X-X`, `0-0-X-0`, `0-0-0-X`, Social Internship, Technical Internship, Seminar, Term Paper, Project, Capstone Project, Practice School, or Industrial Internship [S1].\n\n### Effect on an Honors Degree\nA student is **not eligible** for the award of a **Degree with Honors** if they opt for the betterment option [S1].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        17,
+        23
+      ],
+      "citedSections": [
+        "Betterment",
+        "Terminology"
+      ],
+      "topScoreDense": 0.7849,
+      "topScoreBm25": 11.9472,
+      "totalMs": 13829,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p17_c03",
+          "section": "Betterment",
+          "pageNumber": 17,
+          "pdfPage": 16,
+          "chunkType": "text",
+          "excerpt": "Betterment\n\n• A student may reappear for the semester-end examination for betterment, only in the theory part of a course to improve their grade, provided that the student has passed the course, his/her CGPA is less than or equal to 6.75 and the grade in the respective course is equal to or lower than a 'C'. In case of reappearing for a course, the best of the two grades will be considered.\n\n• A student may re-register for any course in any semester during the program to impr...",
+          "relevanceNote": "Specifies eligibility criteria for betterment by reappearing or re-registering, excluded course types, and states that opting for betterment makes a student ineligible for a Degree with Honors.",
+          "denseScore": 0.7849,
+          "bm25Score": 11.9472,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S8",
+          "chunkId": "p23_c04",
+          "section": "Terminology",
+          "pageNumber": 23,
+          "pdfPage": 22,
+          "chunkType": "text",
+          "excerpt": "Basic Sciences: The courses of foundational nature in the areas of Mathematics, Physics, Chemistry, Biology etc., are offered in this category.\n\nBetterment: Betterment is a way that contributes towards improving the students' grade in any course(s). It can be done by either (a) re-appearing or (b) re-registering for the course.\n\nBoard of Studies: Board of Studies (BOS) is an authority as defined in UGC regulations, constituted by Vice Chancellor for each of the department sep...",
+          "relevanceNote": "Defines betterment as improving a grade by either re-appearing or re-registering for a course.",
+          "denseScore": 0.69,
+          "bm25Score": 5.385,
+          "rrfScore": 0.0431
+        }
+      ]
+    },
+    {
+      "id": "Q7",
+      "category": "compulsory",
+      "question": "What is the maximum number of credits I can register for in a regular semester and in the summer term?",
+      "expectedPages": [
+        6,
+        7,
+        29
+      ],
+      "answer": "Based on the KLH academic regulations:\n\n- **Regular Semester:** The maximum credit load is **30 credits** per semester (the recommended load is 22–24 credits) [S3]. Students who wish to accelerate can register for up to 30 credits by taking courses from later semesters in advance [S2], though prior permission from the Dean of Academics is required for acceleration or overloading [S2, S8].\n- **Summer Term:** The maximum credit load is **12 credits** [S1, S2].\n\n| Term | Maximum Credit Load |\n| :--- | :--- |\n| Regular Semester | 30 credits [S3] |\n| Summer Term | 12 credits [S1] |",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        6,
+        7,
+        29
+      ],
+      "citedSections": [
+        "Registration Process",
+        "FAQs"
+      ],
+      "topScoreDense": 0.7998,
+      "topScoreBm25": 16.7451,
+      "totalMs": 12294,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p07_c03",
+          "section": "Registration Process",
+          "subsection": "Summer Term Registration",
+          "pageNumber": 7,
+          "pdfPage": 6,
+          "chunkType": "text",
+          "excerpt": "Summer Term Registration\n\nThe Summer Term is designed to help students catch up or get ahead. Here are the guidelines:\n\n• Eligibility: Students can register for summer courses if they have backlogs to clear, need to fulfill pre-requisites, or have been approved for acceleration.\n\n• Credit Limit: The maximum credit load for the summer term is 12.\n\n• Timetable Clashes: Students should ensure there are no conflicts in their summer course schedule.\n\n• Attendance & Promotion: The...",
+          "relevanceNote": "States that the maximum credit load for the summer term is 12.",
+          "denseScore": 0.7998,
+          "bm25Score": 16.7451,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S2",
+          "chunkId": "p29_c01",
+          "section": "FAQs",
+          "pageNumber": 29,
+          "pdfPage": 28,
+          "chunkType": "faq",
+          "excerpt": "Q: Can I accelerate or decelerate my studies?\n\nA: Students are generally recommended to register for 20 to 24 credits in each semester. Students who cannot cope up with such load, may consult their counsellor and Head of the Department to register in lower number of credits. This process is called \"Deceleration\". Students who do not register on time, may also be forced to decelerate to compensate the classwork that they missed due to late registration. In both the cases of de...",
+          "relevanceNote": "Confirms students can register for up to 30 credits to accelerate and up to 12 credits in the optional Summer Term, with Dean of Academics approval.",
+          "denseScore": 0.7939,
+          "bm25Score": 13.8425,
+          "rrfScore": 0.05
+        },
+        {
+          "sourceId": "S3",
+          "chunkId": "p06_c02",
+          "section": "Registration Process",
+          "subsection": "Key Guidelines",
+          "pageNumber": 6,
+          "pdfPage": 5,
+          "chunkType": "text",
+          "excerpt": "Key Guidelines\n\n• Course Availability: Students are permitted to register only for courses offered in the specific semester of enrollment.\n\n• Prerequisites: Any prerequisite courses must be successfully completed before registering for subsequent courses.\n\n• Timely Registration: Students must register on the designated registration day. KLEF reserves the right to deny late registrations.\n\n• Add/Drop/Change Period: Students have a one-week window from the start of classes to a...",
+          "relevanceNote": "Specifies the recommended credit load (22-24) and the maximum credit load per regular semester (30).",
+          "denseScore": 0.7862,
+          "bm25Score": 10.326,
+          "rrfScore": 0.04884
+        },
+        {
+          "sourceId": "S8",
+          "chunkId": "p06_c04",
+          "section": "Registration Process",
+          "subsection": "Registration Flexibilities",
+          "pageNumber": 6,
+          "pdfPage": 5,
+          "chunkType": "text",
+          "excerpt": "Registration Flexibilities\n\n• Choice of electives: Students have the flexibility to choose from a diverse set of elective courses that align with their personal interests or career objectives.\n\n• Choice of faculty: Students have the flexibility to choose their preferred faculty members for certain courses, depending on departmental policies and course availability.\n\n• Acceleration & Overloading: Students can accelerate their progress by taking courses from the next semester i...",
+          "relevanceNote": "Notes that prior permission from the Dean of Academics is required for acceleration or overloading.",
+          "denseScore": 0.731,
+          "bm25Score": 5.1896,
+          "rrfScore": 0.04098
+        }
+      ]
+    },
+    {
+      "id": "Q8",
+      "category": "compulsory",
+      "question": "What is the difference between a Minor degree and a Double Major in additional credits required?",
+      "expectedPages": [
+        5
+      ],
+      "answer": "The main difference in additional credits required between a **Minor degree** and a **Double Major** is **20 credits**:\n\n| Program Add-on | Additional Credits Required | Description |\n| --- | --- | --- |\n| **Minor Degree** | **20 additional credits** [S1] | Awarded by fulfilling all requirements of your primary discipline and completing a specified set of courses from another discipline [S1]. |\n| **Double Major** | **40 additional credits** [S1] | Awarded by fulfilling the requirements of your first major and earning 40 additional credits from a selected second major stream [S1], allowing you to specialize in two academic fields within a single bachelor's degree [S7]. |",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        5,
+        24
+      ],
+      "citedSections": [
+        "Academic Flexibilities",
+        "Terminology"
+      ],
+      "topScoreDense": 0.8099,
+      "topScoreBm25": 21.9282,
+      "totalMs": 8324,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p05_c03",
+          "section": "Academic Flexibilities",
+          "subsection": "Program Add-ons",
+          "pageNumber": 5,
+          "pdfPage": 4,
+          "chunkType": "text",
+          "excerpt": "Program Add-ons\n\n• Specialization: Specialization degree can be awarded if student completes five professional electives in the same track of his/her interest in addition to fulfilling all other degree requirements.\n\n• Minor: Minor degree can be awarded if student fulfills all the program requirements of their discipline and are successful in completing a specified set of courses from another discipline through which they earn an additional 20 credits are eligible to get mino...",
+          "relevanceNote": "States the additional credit requirements for a Minor (20 credits) and a Double Major (40 credits).",
+          "denseScore": 0.8099,
+          "bm25Score": 21.9282,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S7",
+          "chunkId": "p24_c05",
+          "section": "Terminology",
+          "pageNumber": 24,
+          "pdfPage": 23,
+          "chunkType": "text",
+          "excerpt": "Dissertation: Dissertation is a substantial piece of original research written and defended by a candidate for a degree.\n\nDetention in a course: Student who does not obtain minimum prescribed marks in continuous in-semester evaluation and /or minimum prescribed attendance in a course shall be detained in that course.\n\nDouble Major Degree: A double major degree allows students to specialize in two academic fields while earning a single bachelor's degree.\n\nDropping from the Sem...",
+          "relevanceNote": "Defines a Double Major Degree as specializing in two academic fields while earning a single bachelor's degree.",
+          "denseScore": 0.6966,
+          "bm25Score": 10.6273,
+          "rrfScore": 0.04426
+        }
+      ]
+    },
+    {
+      "id": "Q9",
+      "category": "compulsory",
+      "question": "What are the penalties for copying from unauthorised material and for impersonation in an examination?",
+      "expectedPages": [
+        21,
+        22
+      ],
+      "answer": "According to the KLH **Malpractice penalty policy**, the penalties for these two offenses are as follows:  **1. Copying from Unauthorized Material (Clause 3)** [S1] * **Offense:** Copying from any unauthorized material (such as paper, books, programmable calculators, or palm computers) during the exam [S1]. * **Penalty:** Expulsion from the examination hall, cancellation of the exam performance in that subject, and a fine of **Rs. 1000** [S5].  **2. Impersonation During the Examination (Clause 6)** [S3] * **Both Parties:** Both the impersonator and the original candidate will be expelled from the exam hall [S3]. * **Original Candidate:** Performance will be cancelled in **all subjects** (including practical and project work), and the student will be barred from exams for **two consecutive semesters**. Continuation in the course is subject to academic regulations [S3]. * **Impersonator (if an outsider):** Will be handed over to the police [S3].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        21,
+        22
+      ],
+      "citedSections": [
+        "Malpractice penalty policy"
+      ],
+      "topScoreDense": 0.8139,
+      "topScoreBm25": 13.9045,
+      "totalMs": 4930,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p21_c06",
+          "section": "Malpractice penalty policy",
+          "pageNumber": 21,
+          "pdfPage": 20,
+          "chunkType": "text",
+          "excerpt": "Clause 2: a) Providing or receiving assistance, or communicating with others via oral means, body language, or electronic devices (such as cell phones), either inside or outside the examination hall. b) Smuggling in or out answer sheets, additional sheets, or arranging to send out the question paper or answer sheets during or after the exam. c) Using objectionable or offensive language in the answer paper or in communication with examiners, or attempting to influence examiner...",
+          "relevanceNote": "Defines Clause 3 (copying from unauthorized material during the exam).",
+          "denseScore": 0.8139,
+          "bm25Score": 13.9045,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S5",
+          "chunkId": "p22_c01",
+          "section": "Malpractice penalty policy",
+          "pageNumber": 22,
+          "pdfPage": 21,
+          "chunkType": "text",
+          "excerpt": "Penalty: Expulsion from the examination hall, cancellation of the exam performance in that subject, and a fine of Rs.\n1000.\n\nClause 4: a) Taking the answer script outside the exam hall, tearing the script or any part of it inside or outside the hall. b)\nAppearing for the exam in a drunken condition.\n\nPenalty: Expulsion from the examination hall and cancellation of comprehensive examination performance in that subject and all the other subjects the candidate has already appear...",
+          "relevanceNote": "Specifies the penalty for Clause 3: expulsion, cancellation of performance in that subject, and a Rs. 1000 fine.",
+          "denseScore": 0.7572,
+          "bm25Score": 3.5506,
+          "rrfScore": 0.04577
+        },
+        {
+          "sourceId": "S3",
+          "chunkId": "p22_c02",
+          "section": "Malpractice penalty policy",
+          "pageNumber": 22,
+          "pdfPage": 21,
+          "chunkType": "text",
+          "excerpt": "Clause 5: a) Disobeying examination authorities, creating disturbances, organizing or instigating a walk-out, threatening or assaulting officials, or damaging property inside or outside the exam hall. b) Possession of any lethal weapon or firearm in the examination hall.\n\nPenalty: Expulsion from the exam hall and cancellation of exam performance in all subjects. The student will be debarred from future exams and may forfeit their seat. Outsiders will be handed over to the pol...",
+          "relevanceNote": "Defines Clause 6 (impersonation) and its penalties for both the original candidate and the impersonator.",
+          "denseScore": 0.7753,
+          "bm25Score": 7.1772,
+          "rrfScore": 0.04884
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "compulsory",
+      "question": "Can I change my branch? Who is eligible, and from which semester does the change take effect?",
+      "expectedPages": [
+        10,
+        11,
+        28
+      ],
+      "answer": "Yes, under special cases, KLEF may permit a student to change from one branch to another after the second semester, provided they have fulfilled the admission requirements for the desired branch [S2][S3]. **Who is eligible:** Students who fall in the **top 1%** (based on CGPA up to the 2nd semester) are permitted to change to any branch of their choice within the program discipline [S1]. Additionally, students who have successfully completed all first and second semester courses with a **CGPA of 8 or higher** are eligible to apply, though approval in this case is purely at KLEF's discretion [S1]. In both cases, the transfer is subject to the availability of seats in the desired branch [S1][S3]. **When it takes effect:** All branch changes take effect from the **third semester**, and no branch change is permitted thereafter [S1]. Once made, the branch change is final and binding, and students cannot refuse the change offered [S1].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        10,
+        11,
+        28
+      ],
+      "citedSections": [
+        "Branch Transfer",
+        "FAQs"
+      ],
+      "topScoreDense": 0.8362,
+      "topScoreBm25": 22.7669,
+      "totalMs": 38071,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p11_c01",
+          "section": "Branch Transfer",
+          "pageNumber": 11,
+          "pdfPage": 10,
+          "chunkType": "text",
+          "excerpt": "(a) Top 1% (based on CGPA until 2ndsemester) students will be permitted to change to any branch of their choice within the program discipline.\n\n(b) Apart from students mentioned in above clause, those who have successfully completed all the first and second semester courses and with CGPA greater than or equal to 8 are also eligible to apply, but the change of Branch in such case is purely at the discretion of the KLEF.\n\n(c) All changes of Branch will be effective from third s...",
+          "relevanceNote": "Eligibility criteria (top 1% CGPA or >= 8 CGPA with all 1st/2nd semester courses passed), effective from 3rd semester, final/binding rule, and seat availability.",
+          "denseScore": 0.8362,
+          "bm25Score": 22.7669,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S2",
+          "chunkId": "p10_c04",
+          "section": "Branch Transfer",
+          "pageNumber": 10,
+          "pdfPage": 9,
+          "chunkType": "text",
+          "excerpt": "Branch Transfer\n\nA student admitted to a particular Branch of the B.Tech. Program will normally continue studying in that branch until the completion of the program. However, in special cases the KLEF may permit a student to change from one branch to another after the second semester, provided s/he has fulfilled admission requirement for the branch into which the change is requested.\nThe rules governing change of branch are as listed below:",
+          "relevanceNote": "General policy allowing branch transfer in special cases after the second semester if admission requirements are met.",
+          "denseScore": 0.8252,
+          "bm25Score": 20.0334,
+          "rrfScore": 0.05
+        },
+        {
+          "sourceId": "S3",
+          "chunkId": "p28_c02",
+          "section": "FAQs",
+          "pageNumber": 28,
+          "pdfPage": 27,
+          "chunkType": "faq",
+          "excerpt": "Q: Can I get an attendance waiver?\n\nA: Students with a CGPA and SGPA of 9.00 or higher in the previous semester can get an attendance waiver for up to three courses with prior approval.\n\nQ: What is the minimum attendance requirement for promotion?\n\nA: 85% attendance is required for course promotion and appearing for the semester-end exam.\n\nQ: Can I transfer to a different branch?\n\nA: Under special circumstances, you may be permitted to transfer branches after the second semes...",
+          "relevanceNote": "FAQ confirming branch transfer after the second semester based on CGPA and seat availability.",
+          "denseScore": 0.7399,
+          "bm25Score": 4.6351,
+          "rrfScore": 0.04696
+        }
+      ]
+    },
+    {
+      "id": "U1",
+      "category": "unseen",
+      "question": "What is the minimum CGPA required to graduate with a B.Tech. degree, and what is the maximum time limit?",
+      "expectedPages": [
+        10
+      ],
+      "answer": "To graduate with a B.Tech. degree, you must meet the following requirements:\n\n- **Minimum CGPA:** Achieve a minimum Cumulative Grade Point Average (CGPA) of **5.25** by the end of the program [S1].\n- **Maximum Time Limit:** Complete all program requirements within a maximum of **8 years** (with a minimum of 8 regular semesters, excluding summer terms) [S1].",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        10
+      ],
+      "citedSections": [
+        "Requirements for the award of Degree"
+      ],
+      "topScoreDense": 0.8603,
+      "topScoreBm25": 26.3154,
+      "totalMs": 10913,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p10_c01",
+          "section": "Requirements for the award of Degree",
+          "pageNumber": 10,
+          "pdfPage": 9,
+          "chunkType": "text",
+          "excerpt": "• Internships: Complete both a Social Internship and a Technical Internship.\n\n• Audit Courses: Successfully complete all audit courses outlined in the program structure.\n\n• Minimum CGPA: Achieve a minimum Cumulative Grade Point Average (CGPA) of 5.25 by the end of the program.\n\n• Extra Courses: Students with extra courses having 'DT' or 'F' grades can still graduate if they meet all other requirements. However, these courses will be factored into the CGPA calculation.\n\n• Time...",
+          "relevanceNote": "Specifies the minimum CGPA of 5.25 and maximum time limit of 8 years (minimum 8 regular semesters) to graduate with a B.Tech. degree.",
+          "denseScore": 0.8603,
+          "bm25Score": 26.3154,
+          "rrfScore": 0.05122
+        }
+      ]
+    },
+    {
+      "id": "U2",
+      "category": "unseen",
+      "question": "How many credits is one Lecture hour, one Practical hour, and one Skill-based practice hour under L-T-P-S?",
+      "expectedPages": [
+        4
+      ],
+      "answer": "Under the **L-T-P-S** course credit structure [S1]:\n\n* **1 Lecture hour** (or Tutorial hour) = **1 credit** [S1]\n* **1 Practical hour** = **0.5 credits** [S1]\n* **1 Skill-based practice hour** = **0.25 credits** [S1]",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        4
+      ],
+      "citedSections": [
+        "Course Credit Structure"
+      ],
+      "topScoreDense": 0.8616,
+      "topScoreBm25": 45.6358,
+      "totalMs": 28757,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p04_c05",
+          "section": "Course Credit Structure",
+          "pageNumber": 4,
+          "pdfPage": 3,
+          "chunkType": "text",
+          "excerpt": "Course Credit Structure\n\nCredits are allocated to courses based on the L-T-P-S structure:\n\n• Every Lecture or Tutorial hour equals 1 credit.\n\n• Every Practical hour equals 0.5 credits.\n\n• Every Skill-based practice hour equals 0.25 credits.",
+          "relevanceNote": "States the credit allocation for Lecture/Tutorial, Practical, and Skill-based practice hours under the L-T-P-S structure.",
+          "denseScore": 0.8616,
+          "bm25Score": 45.6358,
+          "rrfScore": 0.05122
+        }
+      ]
+    },
+    {
+      "id": "U3",
+      "category": "unseen",
+      "question": "What happens if a student commits a third plagiarism offense?",
+      "expectedPages": [
+        22,
+        23
+      ],
+      "answer": "Under the Plagiarism Penalty Policy, if a student commits a third plagiarism offense: * The student will face **suspension from the university for one academic term** [S1]. * A record of **academic misconduct** will be **permanently placed** in the student's academic file [S1].  *(Note: Further violations after the third offense may lead to expulsion from the university [S2].)*",
+      "insufficientInfo": false,
+      "confidence": "high",
+      "citedPages": [
+        22,
+        23
+      ],
+      "citedSections": [
+        "Plagiarism Penalty Policy"
+      ],
+      "topScoreDense": 0.8708,
+      "topScoreBm25": 20.0411,
+      "totalMs": 29579,
+      "pageCitationHit": true,
+      "citations": [
+        {
+          "sourceId": "S1",
+          "chunkId": "p22_c07",
+          "section": "Plagiarism Penalty Policy",
+          "subsection": "Third Offense",
+          "pageNumber": 22,
+          "pdfPage": 21,
+          "chunkType": "text",
+          "excerpt": "Third Offense\n\n• The student will face suspension from the university for one academic term. A record of academic misconduct will be permanently placed in the student's academic file.",
+          "relevanceNote": "States the penalty for a third plagiarism offense: one academic term suspension and a permanent academic misconduct record.",
+          "denseScore": 0.8708,
+          "bm25Score": 20.0411,
+          "rrfScore": 0.05122
+        },
+        {
+          "sourceId": "S2",
+          "chunkId": "p23_c01",
+          "section": "Plagiarism Penalty Policy",
+          "subsection": "Repeated Violations",
+          "pageNumber": 23,
+          "pdfPage": 22,
+          "chunkType": "text",
+          "excerpt": "Repeated Violations\n\n• Further violations after the third offense may lead to expulsion from the university.\n\nIn cases of group work, if plagiarism is identified, all group members will be held equally accountable unless it can be demonstrated that the act of plagiarism was isolated to specific individuals.",
+          "relevanceNote": "Notes that further violations after the third offense may lead to expulsion.",
+          "denseScore": 0.8461,
+          "bm25Score": 14.9265,
+          "rrfScore": 0.05
+        }
+      ]
+    },
+    {
+      "id": "O1",
+      "category": "out_of_scope",
+      "question": "What are the hostel accommodation fees and weekly mess menu at KLH?",
+      "answer": "I'm sorry, but the attached KLH regulations document (KLH_Document.pdf) does not provide sufficient information about hostel accommodation fees or the weekly mess menu at KLH. For those details, please contact the university administration or hostel office directly.",
+      "insufficientInfo": true,
+      "confidence": "none",
+      "citedPages": [],
+      "citedSections": [],
+      "topScoreDense": 0.6381,
+      "topScoreBm25": 4.183,
+      "totalMs": 47332,
+      "outOfScopeHandled": true,
+      "citations": []
+    },
+    {
+      "id": "O2",
+      "category": "out_of_scope",
+      "question": "What are the campus bus timings and routes from Vijayawada?",
+      "answer": "I'm sorry, the attached KLH regulations document (KLH_Document.pdf) does not provide any information about campus bus timings or routes from Vijayawada.",
+      "insufficientInfo": true,
+      "confidence": "none",
+      "citedPages": [],
+      "citedSections": [],
+      "topScoreDense": 0.6633,
+      "topScoreBm25": 0,
+      "totalMs": 46912,
+      "outOfScopeHandled": true,
+      "citations": []
+    },
+    {
+      "id": "O3",
+      "category": "out_of_scope",
+      "question": "Who won the 2024 ICC Men T20 Cricket World Cup?",
+      "answer": "I am sorry, but the attached KLH regulations document (KLH_Document.pdf) does not provide sufficient information to answer who won the 2024 ICC Men's T20 Cricket World Cup. I can only answer questions based on the university academic regulations contained in that document.",
+      "insufficientInfo": true,
+      "confidence": "none",
+      "citedPages": [],
+      "citedSections": [],
+      "topScoreDense": 0.4747,
+      "topScoreBm25": 2.2413,
+      "totalMs": 42980,
+      "outOfScopeHandled": true,
+      "citations": []
+    }
+  ]
+}

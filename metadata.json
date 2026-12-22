@@ -1,0 +1,6 @@
+{
+  "name": "KLH Academic Rules Assistant",
+  "description": "Citation-grounded RAG assistant for KL Deemed to be University Y25 B.Tech. AI & Data Science academic regulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
